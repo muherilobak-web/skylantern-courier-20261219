@@ -1,0 +1,19 @@
+/* Skylantern Courier page shell: letterboxed canvas on a dusk backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% 30%, #3a2360 0%, #171233 55%, #0b0820 100%);
+  color: #f4e3c1;
+  font-family: Verdana, Geneva, sans-serif;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh; padding: 16px;
+}
+#stage { width: min(1280px, 100%); }
+#game-canvas {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 14px; border: 2px solid rgba(255, 209, 102, 0.45);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
+  background: #1b1f4b; cursor: grab; touch-action: none;
+}
+#game-canvas:active { cursor: grabbing; }
+#fallback { text-align: center; font-size: 13px; color: rgba(244, 227, 193, 0.65); margin: 10px 0 0; }
